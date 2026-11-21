@@ -118,3 +118,31 @@ Decision Tree (Baseline)        [███████████████�
 ```
 
 ---
+## 🔍 Explainable AI (XAI) & TreeSHAP Attribution Framework
+
+To satisfy judicial requirements for transparency and procedural due process, this system integrates **TreeSHAP** (Tree-based SHapley Additive exPlanations) for local and global model interpretations.
+
+### How TreeSHAP Operates in the Platform
+For every assessed participant, the raw CatBoost log-odds output is decomposed additively into feature contributions:
+
+$$f(x) = \phi_0 + \sum_{i=1}^{M} \phi_i(x)$$
+
+Where:
+- $\phi_0$ represents the base expected recidivism risk across the court population ($0.52$).
+- $\phi_i(x)$ is the exact Shapley attribution value for feature $i$.
+- $\phi_i > 0$ indicates a risk-increasing factor (e.g., prior felony convictions, unexcused program absences).
+- $\phi_i < 0$ indicates a risk-mitigating protective factor (e.g., verified employment, consecutive clean toxicology screenings).
+
+```
+TreeSHAP Local Attribution Example (Assessment #13):
+-----------------------------------------------------------------------------------
+Base Expected Value:                                                    0.520
+[+] Prior Felony Record (> 2)              +0.065 ---> (Risk Increasing)
+[-] Verified Full-Time Employment (85%)    -0.075 <--- (Risk Mitigating)
+[-] Clean Urine Toxicology (0 Positives)   -0.091 <--- (Risk Mitigating)
+[-] High Attendance Rate (26 Sessions)     -0.112 <--- (Risk Mitigating)
+-----------------------------------------------------------------------------------
+Final Estimated Recidivism Risk:                                        0.379 (LOW)
+```
+
+---
