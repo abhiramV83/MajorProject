@@ -380,3 +380,35 @@ $$	ext{Disparate Impact Ratio} = rac{P(\hat{Y}=1 \mid 	ext{African-American})}{
 The Disparate Impact ratio of **0.962** falls well within the legal **Four-Fifths (80%) Rule** ($[0.80, 1.25]$), verifying that the dynamic model does not exhibit statistically adverse disparate impact.
 
 ---
+## 🛠️ Step-by-Step Local Installation Guide
+
+### Prerequisites
+- **Python**: Version `3.11.x` (recommended: `3.11.9`)
+- **Node.js**: Version `18.x` or higher (recommended: `20.x`)
+- **PostgreSQL**: Version `15+` (or free [Neon Serverless Postgres](https://neon.tech))
+- **Git**: Version `2.x+`
+
+### 1. Clone the Repository
+```bash
+git clone https://github.com/abhiramV83/MajorProject.git
+cd MajorProject
+```
+
+### 2. Backend Setup & Configuration
+```bash
+# Navigate to backend directory
+cd backend
+
+# Create and activate Python virtual environment
+python -m venv .venv
+
+# Windows activation:
+.venv\Scripts\activate
+# macOS/Linux activation:
+source .venv/bin/activate
+
+# Install required runtime dependencies
+pip install -r requirements.txt
+```
+
+---
