@@ -194,3 +194,32 @@ Unlike automated sentencing algorithms that have drawn criticism for unchecked a
 *All judicial decisions require mandatory written rationale, which is permanently logged in the PostgreSQL audit trail for oversight and bias auditing.*
 
 ---
+## 💻 Technology Stack & Infrastructure
+
+### Frontend Client
+- **Framework**: React 19 + Vite 8
+- **Styling**: Tailwind CSS with customized design system tokens
+- **Data Visualization**: Recharts (TreeSHAP waterfall charts, longitudinal trajectory graphs, fairness distributions)
+- **Icons**: Lucide React
+- **Notifications**: React Hot Toast
+- **Routing**: React Router DOM v7
+
+### Backend Server
+- **Framework**: FastAPI (Python 3.11.9)
+- **ASGI Server**: Uvicorn with asynchronous request worker pools
+- **Data Validation & Schemas**: Pydantic v2 with `email-validator`
+- **Database ORM**: SQLAlchemy 2.0 with connection pooling
+- **Security & Cryptography**: Passlib (Bcrypt password hashing), PyJWT (RS256/HS256 tokens)
+
+### Machine Learning & Data Science
+- **Gradient Boosting Core**: CatBoost 1.2.10
+- **Alternative Benchmarks**: LightGBM, XGBoost, Scikit-learn 1.6, InterpretML
+- **Model Serialization**: Joblib / Pickle
+- **Explainability**: SHAP (TreeSHAP) & Custom Waterfall Decomposition
+
+### Production Cloud Hosting
+- **Frontend Hosting**: Vercel Edge Network
+- **Backend Hosting**: Render Cloud Services (Standard Web Service)
+- **Database Engine**: Neon Serverless PostgreSQL with SSL connection pooling
+
+---
