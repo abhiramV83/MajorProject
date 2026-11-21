@@ -620,3 +620,17 @@ For academic defense and seminar presentations, the repository includes comprehe
 - **Slide 9**: Quantitative Holdout Performance & +7.03% Accuracy Gain Demonstration
 
 ---
+## 🗺️ Project Roadmap & Future Enhancements
+
+- [x] Two-Stage Longitudinal CatBoost Machine Learning Pipeline
+- [x] TreeSHAP Explainability & Interactive Waterfall Attribution Visualizer
+- [x] Counterfactual What-If Intervention Simulation Engine
+- [x] Human-in-the-Loop Judicial Adjudication with Written Rationale Capture
+- [x] Automated PDF Court Order Generation & Stamping
+- [x] Algorithmic Fairness Audits across Race and Gender
+- [x] Phone-First Mobile Optimization & Automated Playwright Audit Gate
+- [ ] Integration with HL7/FHIR Clinical Electronic Health Record (EHR) Systems
+- [ ] Multi-Center Prospective Validation across County Jurisdictions
+- [ ] Longitudinal Survival Analysis via Cox Proportional Hazards Modeling
+
+---
