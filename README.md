@@ -658,4 +658,21 @@ This project is developed for academic research and educational evaluation.
 Created by **Abhiram V** & Research Collaborators.
 
 ---
+
+## 📚 Academic Citation & BibTeX
+
+If you use this software, system architecture, or experimental methodology in your academic research, papers, or thesis, please cite this project as follows:
+
+```bibtex
+@misc{abhiram2026drugcourt_dss,
+  author       = {Abhiram, V. and Collaborators},
+  title        = {{Explainable AI-Based Human-in-the-Loop Dynamic Recidivism Risk Prediction and Prescriptive Intervention Decision Support System}},
+  year         = {2026},
+  publisher    = {GitHub},
+  howpublished = {\url{https://github.com/abhiramV83/MajorProject}},
+  note         = {Clinical Decision Support System for Problem-Solving Drug Courts utilizing CatBoost, TreeSHAP, and Counterfactual Simulation}
+}
+```
+
+---
 *For inquiries, research collaboration, or technical feedback, please open a GitHub issue or contact the project maintainer.*
