@@ -529,3 +529,23 @@ Follow these exact steps to run and test the application on your physical mobile
 > The frontend communicates with the relative base path `/api`. When opened on your phone, API requests go to `http://<YOUR_PC_LAN_IP>:5173/api/...`. The Vite server on your PC transparently proxies these requests internally to `http://127.0.0.1:8000`. This completely prevents mobile connection failures and CORS issues.
 
 ---
+### Connecting from a Physical Mobile Device
+
+1. **Verify Shared Network**: Confirm your desktop computer and mobile phone are connected to the same Wi-Fi network.
+2. **Obtain PC LAN IP**:
+   ```powershell
+   ipconfig   # On Windows (Look for IPv4 under active Wi-Fi, e.g. 192.168.0.107)
+   ifconfig   # On Linux / macOS
+   ```
+3. **Start Backend**:
+   ```bash
+   python -m uvicorn app.main:app --app-dir backend --host 127.0.0.1 --port 8000
+   ```
+4. **Start Frontend with Network Host Flag**:
+   ```bash
+   cd frontend
+   npx vite --host 0.0.0.0 --port 5173
+   ```
+5. **Open on Phone Browser**: Navigate to `http://<YOUR_PC_IP>:5173` on mobile Safari or Chrome.
+
+---
