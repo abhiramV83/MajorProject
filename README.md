@@ -166,3 +166,31 @@ Every simulation run records an audit entry documenting:
 > **Note of Caution**: Simulations represent statistical associations within historical cohort data and are presented to judicial officers as advisory tools, not absolute deterministic outcomes.
 
 ---
+## ⚖️ Human-in-the-Loop (HITL) Adjudication & Audit Governance
+
+Unlike automated sentencing algorithms that have drawn criticism for unchecked autonomy, this DSS enforces an unwavering **Human-in-the-Loop mandate**:
+
+```
+[ AI Model Output ] ──> [ TreeSHAP Attribution ] ──> [ Presiding Judge / Officer ]
+                                                                 │
+                                ┌────────────────────────────────┴────────────────────────────────┐
+                                ▼                                ▼                                ▼
+                          [ ACCEPT ]                       [ MODIFY ]                       [ REJECT ]
+                                │                                │                                │
+                                └────────────────────────────────┼────────────────────────────────┘
+                                                                 ▼
+                                                  [ Official Judicial Reason ]
+                                                                 │
+                                                                 ▼
+                                                [ Immutable Audit Trail Log ]
+```
+
+### Official Adjudication Categories:
+- **`ACCEPT`**: Adopts the algorithmic recommendation and supervision tier as-is.
+- **`MODIFY`**: Modifies supervision conditions or clinical requirements under judicial discretion.
+- **`REJECT`**: Formally overrides the algorithmic finding (e.g., in light of clinical mitigating factors, family support, or medical conditions).
+- **`DEFER`**: Postpones formal disposition pending updated laboratory toxicology results.
+
+*All judicial decisions require mandatory written rationale, which is permanently logged in the PostgreSQL audit trail for oversight and bias auditing.*
+
+---
