@@ -457,3 +457,21 @@ Demo participants and assessments ready (DC-109284, DC-204918, DC-301827).
 ```
 
 ---
+### 5. Frontend Client Setup & Launch
+
+Open a separate terminal window:
+
+```bash
+# Navigate to the frontend directory
+cd frontend
+
+# Install Node dependencies
+npm install
+
+# Launch the development server
+npm run dev
+```
+
+*The application will boot at:* `http://localhost:5173`
+
+---
