@@ -12,3 +12,13 @@
 [![License-Research-Prototype](https://img.shields.io/badge/License-Academic_Research_Prototype-blue?style=for-the-badge)](LICENSE)
 
 ---
+## 📌 Executive Summary & System Mission
+
+Modern criminal justice and problem-solving drug diversion programs require decision tools that balance public safety, behavioral rehabilitation, and fairness. Traditional actuarial risk assessments (such as COMPAS or static LSI-R) suffer from critical limitations:
+1. **Static Bias**: They evaluate historical criminal records at booking ($t_0$), treating risk as a permanent, immutable attribute rather than an evolving state.
+2. **Black-Box Opacity**: Practitioners cannot verify *why* a particular risk level was calculated, preventing meaningful judicial scrutiny.
+3. **No Prescriptive Guidance**: Existing tools predict failure but fail to answer: *"What evidence-based clinical interventions will mitigate this participant's specific risk factors?"*
+
+This system introduces a **Human-in-the-Loop (HITL) Dynamic Recidivism Risk Prediction and Prescriptive Intervention Decision Support System**. Built upon real-world judicial supervision workflows and trained on the National Institute of Justice (NIJ) Recidivism Dataset (25,835 judicial records), the platform transitions justice systems from punitive prediction to proactive rehabilitation.
+
+---
