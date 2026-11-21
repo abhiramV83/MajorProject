@@ -498,3 +498,34 @@ dist/assets/charts-WNlMGzI_.js            421.00 kB │ gzip: 119.20 kB
 ```
 
 ---
+## 📱 Mobile Testing & Real-Device Setup (Phone-First Quality Gate)
+
+Follow these exact steps to run and test the application on your physical mobile phone (iPhone or Android) on the same local Wi-Fi network.
+
+### Network & Server Architecture
+
+```
+┌────────────────────────────────────────────────────────┐
+│ Mobile Phone (Safari / Chrome Mobile)                  │
+│ URL: http://<YOUR_PC_LAN_IP>:5173                      │
+└──────────────────────────┬─────────────────────────────┘
+                           │ Wi-Fi Network Request
+                           ▼
+┌────────────────────────────────────────────────────────┐
+│ Vite Dev Server (Host PC: port 5173)                   │
+│ - Bound to 0.0.0.0 (Network Accessible)                │
+│ - Internal Proxy: /api/*  ───►  http://127.0.0.1:8000   │
+└──────────────────────────┬─────────────────────────────┘
+                           │ Local Loopback (Internal)
+                           ▼
+┌────────────────────────────────────────────────────────┐
+│ FastAPI Backend Server (Host PC: port 8000)            │
+│ - Dev CORS allows LAN IP subnets (192.168.*, 10.*)     │
+│ - Production stays strictly locked down                │
+└────────────────────────────────────────────────────────┘
+```
+
+> **Why your phone never calls `localhost:8000`:**  
+> The frontend communicates with the relative base path `/api`. When opened on your phone, API requests go to `http://<YOUR_PC_LAN_IP>:5173/api/...`. The Vite server on your PC transparently proxies these requests internally to `http://127.0.0.1:8000`. This completely prevents mobile connection failures and CORS issues.
+
+---
