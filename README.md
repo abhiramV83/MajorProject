@@ -585,3 +585,27 @@ node scripts/check-mobile.mjs
   - `200% Accessibility Zoom` & Interactive Drawer/Modal validation
 
 ---
+## ☁️ Cloud Production Deployment Guide
+
+The platform is designed for zero-friction cloud deployment:
+
+### Backend Deployment (Render)
+1. Link your GitHub repository to [Render](https://render.com).
+2. Choose **Web Service** and select the repository root.
+3. The included `render.yaml` automatically sets:
+   - **Environment**: Python 3.11.9
+   - **Build Command**: `pip install -r backend/requirements.txt`
+   - **Start Command**: `uvicorn app.main:app --host 0.0.0.0 --port $PORT`
+4. Add environment variables in Render Dashboard:
+   - `DATABASE_URL`: Connection string to your Neon PostgreSQL database.
+   - `SECRET_KEY`: A cryptographically strong 32+ character key.
+   - `ENVIRONMENT`: `production`
+
+### Frontend Deployment (Vercel)
+1. Link your repository to [Vercel](https://vercel.com).
+2. Set **Root Directory** to `frontend`.
+3. Add environment variable:
+   - `VITE_API_URL`: URL to your live Render backend (e.g., `https://decesionsupportsystem.onrender.com/api`).
+4. Click **Deploy**.
+
+---
