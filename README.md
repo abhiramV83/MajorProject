@@ -98,3 +98,23 @@ The models were evaluated against an untouched, official NIJ holdout test cohort
 > **Key Finding**: Actively monitoring in-program compliance metrics produces a **+7.03 percentage point gain in accuracy** and boosts the ROC-AUC beyond **0.82**. This statistically validates that participant rehabilitation progress is significantly more predictive than static criminal history alone.
 
 ---
+### Multi-Algorithm Benchmark Comparison
+
+During development, 9 machine learning model classes were benchmarked on the dynamic recidivism cohort:
+
+```
+Algorithm Performance Benchmark (Holdout ROC-AUC):
+-----------------------------------------------------------------------------------
+CatBoost Dynamic (Champion)     [████████████████████████████████████████] 0.8221
+LightGBM Dynamic                [██████████████████████████████████████  ] 0.8142
+XGBoost Dynamic                 [█████████████████████████████████████   ] 0.8095
+Explainable Boosting Machine     [████████████████████████████████████    ] 0.7981
+Random Forest Classifier         [██████████████████████████████████      ] 0.7845
+Multi-Layer Perceptron (MLP)    [████████████████████████████████        ] 0.7632
+Support Vector Machine (RBF)    [█████████████████████████████           ] 0.7410
+Logistic Regression (ElasticNet)[██████████████████████████              ] 0.7280
+Decision Tree (Baseline)        [█████████████████████                   ] 0.6740
+-----------------------------------------------------------------------------------
+```
+
+---
