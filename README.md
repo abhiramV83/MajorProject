@@ -69,3 +69,17 @@ flowchart TD
 ```
 
 ---
+## 🔬 Two-Stage Machine Learning Methodology
+
+The core machine learning engine abandons single-snapshot risk scoring in favor of a **longitudinal two-stage framework**:
+
+| Property | Stage 1: Intake Baseline Model ($t_0$) | Stage 2: Dynamic Supervision Model ($t_n$) |
+|---|---|---|
+| **Champion Algorithm** | CatBoost Classifier (`catboost_intake_champion`) | CatBoost Classifier (`catboost_dynamic_champion`) |
+| **Observation Window** | Baseline Day 0 (Booking / Program Entry) | Ongoing Bi-Weekly / Monthly Checkpoints |
+| **Input Feature Scope** | Prior arrests, prior felony convictions, age at first arrest, initial risk assessment score | Intake history + Dynamic Supervision Metrics (attendance, drug screens, employment %) |
+| **Prediction Objective**| 3-Year Felony Re-arrest Probability | Dynamic 3-Year Risk Trajectory & Delta ($\Delta_{	ext{risk}}$) |
+| **Optimization Target** | Maximize ROC-AUC on static legal history | Maximize Balanced F1 & Recall on behavioral milestones |
+| **Explainability** | TreeSHAP baseline attribution waterfall | Differential TreeSHAP quantifying intervention impact |
+
+---
