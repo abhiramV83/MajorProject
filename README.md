@@ -412,3 +412,31 @@ pip install -r requirements.txt
 ```
 
 ---
+### 3. Environment Variables Configuration
+
+Create a `.env` file in the `backend/` folder:
+
+```env
+# Backend Environment Configuration (.env)
+ENVIRONMENT=development
+DATABASE_URL=postgresql://user:password@localhost:5432/drug_court_dss
+SECRET_KEY=a_very_secure_secret_key_with_at_least_32_characters_for_jwt
+ACCESS_TOKEN_EXPIRE_MINUTES=480
+ALGORITHM=HS256
+
+# Optional External GenAI Narrative Keys (Falls back to rule-based engine if empty)
+OPENAI_API_KEY=
+GROQ_API_KEY=
+
+# CORS Origins
+CORS_ORIGINS=["http://localhost:5173", "http://127.0.0.1:5173"]
+```
+
+Create a `.env` file in the `frontend/` folder:
+
+```env
+# Frontend Environment Configuration (.env)
+VITE_API_URL=http://localhost:8000/api
+```
+
+---
