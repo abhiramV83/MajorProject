@@ -263,3 +263,34 @@ MajorProject/
 ```
 
 ---
+## 🗄️ Database Architecture & Entity Relationships
+
+The platform utilizes a structured relational database deployed on Neon PostgreSQL:
+
+```
+┌──────────────┐       1:N       ┌──────────────────┐       1:N       ┌────────────────────────┐
+│    users     │────────────────▶│   participants   │────────────────▶│      assessments       │
+│──────────────│                 │──────────────────│                 │────────────────────────│
+│ id (PK)      │                 │ id (PK)          │                 │ id (PK)                │
+│ email (UQ)   │                 │ participant_id   │                 │ participant_id (FK)    │
+│ hashed_pw    │                 │ first_name       │                 │ assessor_id (FK)       │
+│ role (ENUM)  │                 │ last_name        │                 │ recidivism_probability │
+│ full_name    │                 │ current_risk     │                 │ risk_level (ENUM)      │
+└──────────────┘                 └──────────────────┘                 │ reviewer_decision      │
+       │                                                              │ reviewer_notes         │
+       │ 1:N                                                          │ top_features (JSONB)   │
+       ▼                                                              └────────────────────────┘
+┌──────────────┐                                                                   │
+│  audit_logs  │                                                                   │ 1:N
+│──────────────│                                                                   ▼
+│ id (PK)      │                                                      ┌────────────────────────┐
+│ user_id (FK) │                                                      │    risk_trajectories   │
+│ action       │                                                      │────────────────────────│
+│ resource_id  │                                                      │ id (PK)                │
+│ timestamp    │                                                      │ assessment_id (FK)     │
+└──────────────┘                                                      │ delta_risk             │
+                                                                      │ trajectory_flag (ENUM) │
+                                                                      └────────────────────────┘
+```
+
+---
