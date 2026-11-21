@@ -440,3 +440,20 @@ VITE_API_URL=http://localhost:8000/api
 ```
 
 ---
+### 4. Database Seeding & Initialization
+
+Execute the database schema creation and demo cohort seeding script:
+
+```bash
+# From within the backend directory with virtual environment activated:
+python seed_demo_data.py
+```
+
+*Expected Terminal Output:*
+```
+Database tables created/verified.
+Demo users seeded: admin@drugcourt.gov, judge@drugcourt.gov, casemanager@drugcourt.gov, officer@drugcourt.gov.
+Demo participants and assessments ready (DC-109284, DC-204918, DC-301827).
+```
+
+---
