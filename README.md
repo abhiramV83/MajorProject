@@ -223,3 +223,43 @@ Unlike automated sentencing algorithms that have drawn criticism for unchecked a
 - **Database Engine**: Neon Serverless PostgreSQL with SSL connection pooling
 
 ---
+## 📂 Project Repository Layout
+
+```
+MajorProject/
+├── backend/                         # FastAPI Backend Application
+│   ├── app/
+│   │   ├── auth/                    # JWT generation, token verification, bcrypt hashing
+│   │   ├── database/                # SQLAlchemy connection pool, session lifecycle
+│   │   ├── ml/                      # Model inference pipelines, CatBoost loader
+│   │   ├── models/                  # Database schema definitions (ORM models)
+│   │   ├── routers/                 # Endpoint routers (auth, participants, assessments, etc.)
+│   │   ├── schemas/                 # Pydantic request/response validation schemas
+│   │   ├── xai/                     # TreeSHAP explainer & waterfall calculators
+│   │   ├── config.py                # Pydantic BaseSettings environment loader
+│   │   └── main.py                  # FastAPI app entry point, CORS, and lifecycle
+│   ├── logs/                        # Historical simulation and decision logs
+│   ├── requirements.txt             # Lean runtime Python dependencies
+│   └── seed_demo_data.py            # Database seeder for demo accounts & cases
+├── frontend/                        # React + Vite Single Page Application
+│   ├── src/
+│   │   ├── components/              # Risk badges, modal dialogues, navigation bars
+│   │   ├── pages/                   # 14 Application Views (Dashboard, Assessments, etc.)
+│   │   ├── services/                # Axios API client, authentication interceptors, mock fallback
+│   │   ├── index.css                # Tailwind base styles and design system variables
+│   │   └── main.jsx                 # React root mounting and router definition
+│   ├── package.json                 # Node.js dependencies and scripts
+│   └── vite.config.js               # Vite bundler configuration & dev server proxy
+├── ml_pipeline/                     # Machine Learning Research & Training Pipelines
+│   ├── production_champion.py       # Production training script for Intake & Dynamic champions
+│   ├── advanced_optimization.py     # Optuna hyperparameter tuning runs
+│   ├── fairness_audit.py            # Demographic parity & equalized odds validation
+│   └── shap_explainer.py            # Global and local SHAP computation scripts
+├── data/                            # Raw and preprocessed NIJ Recidivism Cohort CSV files
+├── models/                          # Serialized champion model weights (.pkl)
+├── render.yaml                      # Infrastructure-as-code deployment specification for Render
+├── requirements.txt                 # Root Python requirements
+└── README.md                        # Project documentation master file
+```
+
+---
