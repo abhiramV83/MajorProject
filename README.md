@@ -341,3 +341,17 @@ Access permissions strictly mirror judicial courtroom roles and responsibilities
 | **Manage User Accounts & Roles** | ❌ | ❌ | ❌ | ✅ |
 
 ---
+## 🔑 Pre-Seeded Demonstration Accounts
+
+For demonstration, academic defense, and evaluation, the database includes four pre-seeded role accounts:
+
+| User Role | Email Address | Password | Intended Workflow |
+|---|---|---|---|
+| **Presiding Judge** | `judge@drugcourt.gov` | `judge123` | Final judicial disposition, recommendation overrides, and court orders |
+| **Case Manager** | `casemanager@drugcourt.gov` | `case123` | Participant intake, monitoring check-ins, what-if intervention modeling |
+| **Probation Officer** | `officer@drugcourt.gov` | `officer123` | Logging drug tests, attendance tracking, supervision milestones |
+| **Court Administrator** | `admin@drugcourt.gov` | `admin123` | System oversight, algorithmic fairness auditing, tamper-evident audit logs |
+
+> **Security Note**: These default credentials are restricted to the demonstration and prototype environments. Production deployments enforce mandatory secret-key rotation and PBKDF2/Bcrypt hash complexity requirements.
+
+---
