@@ -549,3 +549,18 @@ Follow these exact steps to run and test the application on your physical mobile
 5. **Open on Phone Browser**: Navigate to `http://<YOUR_PC_IP>:5173` on mobile Safari or Chrome.
 
 ---
+### Remote Mobile Debugging Workflows
+
+#### Android (Google Chrome Remote Inspection):
+1. Enable **Developer Options** and turn on **USB Debugging** on the Android device.
+2. Connect the device via USB to your host computer.
+3. Open `chrome://inspect/#devices` on your desktop Chrome.
+4. Select **Inspect** next to the Drug Court DSS session to view console errors, network watermarks, and live DOM elements.
+
+#### iOS / iPhone (Safari Web Inspector):
+1. On iPhone: Go to **Settings > Safari > Advanced** and enable **Web Inspector**.
+2. Connect iPhone to macOS computer via USB cable.
+3. Open desktop Safari: **Develop > [Device Name] > [Drug Court DSS Page]**.
+4. Access responsive debugging and console inspection tools.
+
+---
