@@ -294,3 +294,32 @@ The platform utilizes a structured relational database deployed on Neon PostgreS
 ```
 
 ---
+## 🔌 REST API Specification Reference
+
+All endpoints (except health and public auth) require a valid JWT Bearer token: `Authorization: Bearer <token>`.
+
+### Authentication Endpoints
+- `POST /api/auth/login`: Authenticate with email/password; returns JWT access token and user metadata.
+- `GET /api/auth/me`: Retrieve profile of currently authenticated user.
+
+### Participant Management
+- `GET /api/participants`: List docket participants with pagination, search, and status filters.
+- `POST /api/participants`: Register a new participant into the drug court docket.
+- `GET /api/participants/{id}`: Retrieve detailed demographic and supervision metrics for a participant.
+- `PUT /api/participants/{id}`: Update supervision attendance, employment, or drug test counts.
+- `GET /api/participants/{id}/trajectory`: Retrieve longitudinal risk trajectory data points over time.
+
+### Risk Assessment & Prediction
+- `POST /api/assessments`: Initialize a new assessment draft for a participant.
+- `POST /api/assessments/{id}/predict`: Execute CatBoost inference + TreeSHAP computation.
+- `GET /api/assessments/{id}`: Retrieve full assessment findings, narrative, and attribution values.
+- `POST /api/assessments/{id}/simulate`: Run counterfactual intervention simulation.
+- `POST /api/assessments/{id}/review`: Record official judicial disposition (`ACCEPT`, `MODIFY`, `REJECT`).
+- `GET /api/assessments/{id}/shap`: Retrieve raw feature-level SHAP values.
+
+### Clinical Interventions & Reporting
+- `GET /api/interventions`: List active court treatment plans.
+- `POST /api/reports/pdf/{assessment_id}`: Generate downloadable court-stamped PDF summary report.
+- `GET /api/audit`: Query tamper-evident audit logs with date and actor filters.
+
+---
