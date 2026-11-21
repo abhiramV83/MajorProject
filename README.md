@@ -31,3 +31,41 @@ This system introduces a **Human-in-the-Loop (HITL) Dynamic Recidivism Risk Pred
 - **Comprehensive Demographic Fairness Audits**: Validated for Equalized Odds and Disparate Impact across race and gender subgroups to identify and counter systemic bias.
 
 ---
+## 🏗️ System Architecture & Workflow
+
+```mermaid
+flowchart TD
+    subgraph Data_Layer ["Data & Persistence Layer"]
+        A[NIJ Recidivism Cohort Data<br/>25,835 Longitudinal Records] --> B[(Neon PostgreSQL DB<br/>ACID Compliant + Connection Pooling)]
+    end
+
+    subgraph ML_Pipeline ["Explainable ML Pipeline"]
+        B --> C[Feature Engineering & Normalization]
+        C --> D{Assessment Stage}
+        D -->|Intake Stage t0| E[Champion Intake Model<br/>CatBoost Classifier]
+        D -->|Dynamic Supervision tn| F[Champion Dynamic Model<br/>CatBoost Longitudinal]
+        E --> G[TreeSHAP Explainer Engine]
+        F --> G
+        G --> H[Local Attribution Vector & Narratives]
+    end
+
+    subgraph Simulation_Engine ["Prescriptive Intervention Simulator"]
+        F --> I[Counterfactual Simulation Core]
+        I -->|What-If Parameter Adjustments| J[Estimated Risk Delta & Recommendations]
+    end
+
+    subgraph Application_Core ["FastAPI Backend & Security"]
+        H --> K[RESTful API Gateway]
+        J --> K
+        K --> L[JWT RBAC Authentication & Audit Logging Engine]
+    end
+
+    subgraph Client_Presentation ["React + Vite Responsive Frontend"]
+        L --> M[Judicial Dashboard & Docket Review]
+        L --> N[Assessment Detail & TreeSHAP Waterfall Chart]
+        L --> O[Interactive What-If Simulation Workbench]
+        L --> P[Official Court Treatment Order PDF Generator]
+    end
+```
+
+---
