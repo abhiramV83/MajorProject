@@ -146,3 +146,23 @@ Final Estimated Recidivism Risk:                                        0.379 (L
 ```
 
 ---
+## 🔮 Prescriptive What-If Intervention Simulation
+
+The **Counterfactual Intervention Simulation Engine** enables practitioners to model dynamic interventions before issuing formal judicial orders:
+
+### Supported Simulation Parameters
+1. **Clinical Attendance Dosage (`program_attendances`)**: Adjust mandatory supervised counseling sessions between $0$ and $40$.
+2. **Supervision Compliance (`program_unexcused_absences`)**: Model compliance enforcement and attendance thresholds.
+3. **Vocational Re-integration (`percent_days_employed`)**: Model steady job placement and wage security.
+4. **Toxicology Adherence (`drug_tests_clean`)**: Model clean toxicology screens and relapse milestones.
+
+### Formalized Simulation Log Entry
+Every simulation run records an audit entry documenting:
+- Baseline recidivism risk ($P_{	ext{base}}$)
+- Simulated recidivism risk ($P_{	ext{sim}}$)
+- Marginal risk difference ($\Delta_{	ext{risk}} = P_{	ext{sim}} - P_{	ext{base}}$)
+- Prescriptive clinical action recommendations
+
+> **Note of Caution**: Simulations represent statistical associations within historical cohort data and are presented to judicial officers as advisory tools, not absolute deterministic outcomes.
+
+---
