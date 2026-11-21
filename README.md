@@ -634,3 +634,28 @@ For academic defense and seminar presentations, the repository includes comprehe
 - [ ] Longitudinal Survival Analysis via Cox Proportional Hazards Modeling
 
 ---
+## 🤝 Contributing & Code of Conduct
+
+Contributions, bug reports, and research extensions are welcomed!
+1. Fork the Project Repository.
+2. Create your Feature Branch: `git checkout -b feature/clinical-enhancement`
+3. Commit your Changes: `git commit -m 'feat: add longitudinal survival analysis'`
+4. Push to the Branch: `git push origin feature/clinical-enhancement`
+5. Open a Pull Request.
+
+---
+
+## ⚖️ Ethical AI & Judicial Disclaimer
+
+> **IMPORTANT LEGAL & CLINICAL NOTICE**  
+> This software is an **academic research prototype** designed strictly for educational and decision-support research. It is **not** an automated judicial sentencing instrument. Under constitutional due process and evidence-based judicial practice, all algorithmic outputs, risk probabilities, and intervention simulations are **purely advisory**. Final judicial decisions must always be rendered by licensed, presiding human magistrates considering comprehensive individualized mitigating legal facts.
+
+---
+
+## 📄 License & Attribution
+
+This project is developed for academic research and educational evaluation.  
+Created by **Abhiram V** & Research Collaborators.
+
+---
+*For inquiries, research collaboration, or technical feedback, please open a GitHub issue or contact the project maintainer.*
