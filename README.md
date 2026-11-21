@@ -22,3 +22,12 @@ Modern criminal justice and problem-solving drug diversion programs require deci
 This system introduces a **Human-in-the-Loop (HITL) Dynamic Recidivism Risk Prediction and Prescriptive Intervention Decision Support System**. Built upon real-world judicial supervision workflows and trained on the National Institute of Justice (NIJ) Recidivism Dataset (25,835 judicial records), the platform transitions justice systems from punitive prediction to proactive rehabilitation.
 
 ---
+## 🌟 Core System Highlights
+
+- **Two-Stage Longitudinal Modeling**: Evaluates baseline intake risk at court admission ($t_0$) and dynamically adjusts trajectory risk ($t_1 \dots t_n$) as attendance, drug screens, and employment change over time.
+- **Explainable AI (TreeSHAP Local Attributions)**: Generates feature-level attribution vectors for every risk prediction, pinpointing the top mitigating and aggravating risk drivers.
+- **Counterfactual "What-If" Intervention Simulator**: Allows case managers and judges to simulate simulated behavioral scenarios (e.g., $+8$ counseling sessions, $0$ drug screening violations, $+20\%$ employment days) and observe empirical risk score shifts.
+- **Strict Human-in-the-Loop (HITL) Adjudication**: Algorithmic outputs are advisory only. Every judicial disposition requires explicit acceptance, modification, or override by presiding bench officials with full audit logging.
+- **Comprehensive Demographic Fairness Audits**: Validated for Equalized Odds and Disparate Impact across race and gender subgroups to identify and counter systemic bias.
+
+---
