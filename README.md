@@ -475,3 +475,26 @@ npm run dev
 *The application will boot at:* `http://localhost:5173`
 
 ---
+### 6. Production Build Verification
+
+To verify that the frontend compiles cleanly for production deployment:
+
+```bash
+cd frontend
+npm run build
+```
+
+*Expected output:*
+```
+vite v8.3.0 building client environment for production...
+✓ 2553 modules transformed.
+rendering chunks...
+dist/index.html                             2.82 kB │ gzip:   1.17 kB
+dist/assets/index-DBU0S1-u.css             75.54 kB │ gzip:  12.62 kB
+dist/assets/index-BRqOW3Vn.js             268.17 kB │ gzip:  50.93 kB
+dist/assets/vendor-BA9NTIYJ.js            309.45 kB │ gzip: 101.50 kB
+dist/assets/charts-WNlMGzI_.js            421.00 kB │ gzip: 119.20 kB
+✓ built in 873ms
+```
+
+---
