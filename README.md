@@ -609,3 +609,14 @@ The platform is designed for zero-friction cloud deployment:
 4. Click **Deploy**.
 
 ---
+## 🎓 Academic Defense & Presentation Resources
+
+For academic defense and seminar presentations, the repository includes comprehensive speaking notes and slide scripts:
+
+- **Presentation Script & Viva Defense Guide**: [`DrugCourt_DSS_Presentation_Guide_Slides_6_to_9.pdf`](DrugCourt_DSS_Presentation_Guide_Slides_6_to_9.pdf)
+- **Slide 6**: Proposed End-to-End System Architecture
+- **Slide 7**: 9-Step Scientific ML Research Methodology
+- **Slide 8**: Production Implementation & Model Serialization
+- **Slide 9**: Quantitative Holdout Performance & +7.03% Accuracy Gain Demonstration
+
+---
