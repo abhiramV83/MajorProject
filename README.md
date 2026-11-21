@@ -323,3 +323,21 @@ All endpoints (except health and public auth) require a valid JWT Bearer token: 
 - `GET /api/audit`: Query tamper-evident audit logs with date and actor filters.
 
 ---
+## 🛡️ Role-Based Access Control (RBAC) Security Matrix
+
+Access permissions strictly mirror judicial courtroom roles and responsibilities:
+
+| Operational Capability | Presiding Judge (`JUDGE`) | Case Manager (`CASE_MANAGER`) | Probation Officer (`PROBATION_OFFICER`) | Court Administrator (`ADMIN`) |
+|---|:---:|:---:|:---:|:---:|
+| **View Participant Dockets** | ✅ | ✅ | ✅ | ✅ |
+| **Register / Edit Participant Profile** | ❌ | ✅ | ✅ | ✅ |
+| **Run Dynamic AI Predictions** | ✅ | ✅ | ✅ | ✅ |
+| **Execute What-If Simulations** | ✅ | ✅ | ✅ | ✅ |
+| **Submit Official Judicial Review** | ✅ | ✅ | ❌ | ✅ |
+| **Override AI Recommendations (`REJECT`)** | ✅ | ❌ | ❌ | ✅ |
+| **Adopt Simulation into Treatment Order** | ✅ | ✅ | ❌ | ✅ |
+| **Generate & Sign PDF Court Reports** | ✅ | ✅ | ❌ | ✅ |
+| **View System Audit Logs & Telemetry** | ❌ | ❌ | ❌ | ✅ |
+| **Manage User Accounts & Roles** | ❌ | ❌ | ❌ | ✅ |
+
+---
