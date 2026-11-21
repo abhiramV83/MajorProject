@@ -564,3 +564,24 @@ Follow these exact steps to run and test the application on your physical mobile
 4. Access responsive debugging and console inspection tools.
 
 ---
+### Automated Mobile Quality Gate Audit Suite
+
+The application includes an automated Playwright audit verifying viewports from small mobile screens up to desktop resolutions:
+
+```bash
+cd frontend
+node scripts/check-mobile.mjs
+```
+
+- **Output Report**: `mobile-report/report.md`
+- **Captured Viewport Ratios**:
+  - `360 x 640` (Small Android - Portrait & Landscape)
+  - `375 x 667` (iPhone SE - Portrait & Landscape)
+  - `390 x 844` (iPhone 14/15 - Portrait & Landscape)
+  - `412 x 915` (Google Pixel 7/8 - Portrait & Landscape)
+  - `430 x 932` (iPhone Pro Max - Portrait & Landscape)
+  - `768 x 1024` (Tablet Portrait)
+  - `1024 x 768` (Tablet Landscape)
+  - `200% Accessibility Zoom` & Interactive Drawer/Modal validation
+
+---
