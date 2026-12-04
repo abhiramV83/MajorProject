@@ -238,15 +238,15 @@ For LAN testing on a mobile device, start Vite with `npx vite --host 0.0.0.0 --p
 
 **Dept. of CSM, KITS Warangal**, Telangana, India:
 
+- **Sri. H. Bunny Charles** (`charles.hechhula@hotmail.com`) — Project Guide
 - **Lakavath Ranjani** (`lakavathranjani9502@gmail.com`)
-- **Veludandi Abhiram** (`abhiramv1026@gmail.com`)
 - **Masadi Hansika Rao** (`hansikamasadi@gmail.com`)
+- **Veludandi Abhiram** (`abhiramv1026@gmail.com`)
 - **Siribadri Veda Vyshnavi** (`vedavaishnavi1708@gmail.com`)
-- **Sri. H. Bunny Charles** (`bch.csm@kitsw.ac.in`) — Project Guide
 
 ```bibtex
-@misc{ranjani2026drugcourt_dss,
-  author       = {Ranjani, Lakavath and Abhiram, Veludandi and Rao, Masadi Hansika and Vyshnavi, Siribadri Veda and Charles, H. Bunny},
+@misc{charles2026drugcourt_dss,
+  author       = {Charles, H. Bunny and Ranjani, Lakavath and Rao, Masadi Hansika and Abhiram, Veludandi and Vyshnavi, Siribadri Veda},
   title        = {{Explainable AI-Based Human-in-the-Loop Dynamic Recidivism Risk Prediction & Intervention Monitoring System}},
   year         = {2026},
   institution  = {Dept. of CSM, KITS Warangal},
