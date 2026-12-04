@@ -240,14 +240,14 @@ For LAN testing on a mobile device, start Vite with `npx vite --host 0.0.0.0 --p
 
 | Role | Name | Email |
 |---|---|---|
-| Project Guide | **Sri. H. Bunny Charles** | `charles.hechhula@hotmail.com` |
 | Team Member | **Lakavath Ranjani** | `lakavathranjani9502@gmail.com` |
-| Team Member | **Masadi Hansika Rao** | `hansikamasadi@gmail.com` |
 | Team Member | **Veludandi Abhiram** | `abhiramv1026@gmail.com` |
+| Team Member | **Masadi Hansika Rao** | `hansikamasadi@gmail.com` |
 | Team Member | **Siribadri Veda Vyshnavi** | `vedavaishnavi1708@gmail.com` |
+| Project Guide | **Sri. H. Bunny Charles** | `charles.hechhula@hotmail.com` |
 
 ### Citation
 
 If you reference this project or its methodology in academic work, please cite:
 
-> H. B. Charles, L. Ranjani, M. H. Rao, V. Abhiram, and S. V. Vyshnavi, "Explainable AI-Based Human-in-the-Loop Dynamic Recidivism Risk Prediction & Intervention Monitoring System," Dept. of CSM, KITS Warangal, 2026. [Online]. Available: https://github.com/abhiramV83/MajorProject
+> L. Ranjani, V. Abhiram, M. H. Rao, S. V. Vyshnavi, and H. B. Charles, "Explainable AI-Based Human-in-the-Loop Dynamic Recidivism Risk Prediction & Intervention Monitoring System," Dept. of CSM, KITS Warangal, 2026. [Online]. Available: https://github.com/abhiramV83/MajorProject
