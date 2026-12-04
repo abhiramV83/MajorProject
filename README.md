@@ -250,16 +250,4 @@ For LAN testing on a mobile device, start Vite with `npx vite --host 0.0.0.0 --p
 
 If you reference this project or its methodology in academic work, please cite:
 
-```bibtex
-@misc{charles2026drugcourt_dss,
-  author       = {Charles, H. Bunny and Ranjani, Lakavath and
-                  Rao, Masadi Hansika and Abhiram, Veludandi and
-                  Vyshnavi, Siribadri Veda},
-  title        = {{Explainable AI-Based Human-in-the-Loop Dynamic
-                  Recidivism Risk Prediction & Intervention
-                  Monitoring System}},
-  year         = {2026},
-  institution  = {Dept. of CSM, KITS Warangal},
-  howpublished = {\url{https://github.com/abhiramV83/MajorProject}}
-}
-```
+> H. B. Charles, L. Ranjani, M. H. Rao, V. Abhiram, and S. V. Vyshnavi, "Explainable AI-Based Human-in-the-Loop Dynamic Recidivism Risk Prediction & Intervention Monitoring System," Dept. of CSM, KITS Warangal, 2026. [Online]. Available: https://github.com/abhiramV83/MajorProject
