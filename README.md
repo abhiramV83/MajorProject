@@ -238,11 +238,17 @@ For LAN testing on a mobile device, start Vite with `npx vite --host 0.0.0.0 --p
 
 **Dept. of CSM, KITS Warangal**, Telangana, India:
 
-- **Sri. H. Bunny Charles** (`charles.hechhula@hotmail.com`) — Project Guide
-- **Lakavath Ranjani** (`lakavathranjani9502@gmail.com`)
-- **Masadi Hansika Rao** (`hansikamasadi@gmail.com`)
-- **Veludandi Abhiram** (`abhiramv1026@gmail.com`)
-- **Siribadri Veda Vyshnavi** (`vedavaishnavi1708@gmail.com`)
+| Role | Name | Email |
+|---|---|---|
+| Project Guide | **Sri. H. Bunny Charles** | `charles.hechhula@hotmail.com` |
+| Team Member | **Lakavath Ranjani** | `lakavathranjani9502@gmail.com` |
+| Team Member | **Masadi Hansika Rao** | `hansikamasadi@gmail.com` |
+| Team Member | **Veludandi Abhiram** | `abhiramv1026@gmail.com` |
+| Team Member | **Siribadri Veda Vyshnavi** | `vedavaishnavi1708@gmail.com` |
+
+### Citation
+
+If you reference this project or its methodology in academic work, please cite:
 
 ```bibtex
 @misc{charles2026drugcourt_dss,
